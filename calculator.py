@@ -5,3 +5,5 @@ b = 10
 
 print("Addition =", a + b)
 print("Calculator Version 1")
+
+print("Subtraction =", a - b)
